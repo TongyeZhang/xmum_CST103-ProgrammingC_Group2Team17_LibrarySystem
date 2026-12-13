@@ -15,19 +15,19 @@ int
 /* 2. 图书结构体：请确认字段后填写 */
 //标出用途
 //all books list
-typedef struct {
-    int number_ID;
-    char book_name[100];
-    char author[100];
-    
-} book_copies;
+typedef struct{
+    char title[100];
+    char author[50];
+    char ID[100];
+}total_copies;
+
 //borrow books list 
-typedef struct {
-    int number_ID;
-    char book_name[100];
-    char author[100];
-    
-} borrow_list;
+typedef struct{
+    char title[100];
+    char author[50];
+    char ID[100];
+    int borrow_days;
+}borrow_list;
 
 
 /* 3. 成员结构体：请确认字段后填写 */

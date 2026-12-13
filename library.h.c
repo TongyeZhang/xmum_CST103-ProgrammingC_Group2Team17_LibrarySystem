@@ -8,13 +8,20 @@
 #define MAX_BORROW_DAYS 14
 #define FINE_PER_DAY 0.5
 
+//变量名
+int borrow_days;
+int total_fine;
+int 
 /* 2. 图书结构体：请确认字段后填写 */
+//标出用途
+//all books list
 typedef struct {
     int number_ID;
     char book_name[100];
     char author[100];
     
 } book_copies[10];
+//borrow books list 
 typedef struct {
     int number_ID;
     char book_name[100];

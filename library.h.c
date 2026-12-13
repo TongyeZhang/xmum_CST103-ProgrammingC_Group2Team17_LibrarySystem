@@ -20,14 +20,14 @@ typedef struct {
     char book_name[100];
     char author[100];
     
-} book_copies[10];
+} book_copies;
 //borrow books list 
 typedef struct {
     int number_ID;
     char book_name[100];
     char author[100];
     
-} borrow_list[3];
+} borrow_list;
 
 
 /* 3. 成员结构体：请确认字段后填写 */
